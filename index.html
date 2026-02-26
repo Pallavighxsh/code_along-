@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>code_along()</title>
+
+<link rel="stylesheet" href="./styles.css">
+
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+<div class="cursor"></div>
+<div class="cursor-trail"></div>
+<div class="menu">
+  <div class="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+
+  <div class="menu-panel">
+    <div class="menu-grid">
+      <div><a href="index.html">Dashboard</a></div>
+      <div><a href="about.html">About</a></div>
+      <div><a href="events.html">Events</a></div>
+      <div><a href="contact.html">Contact</a></div>
+      <div>Link1</div>
+      <div>Link2</div>
+      <div>Link3</div>
+      <div>Link4</div>
+    </div>
+  </div>
+</div>
+
+<header class="header-title">code_along()</header>
+
+<!-- HERO -->
+<section class="stage">
+
+<div class="card center-card">
+<pre id="terminal"></pre>
+</div>
+
+<div class="card top-left">
+<h3 class="serif">About</h3>
+<p>
+Code_Along is a positive peer-learning community where developers show up, code together, and leave with real progress. 
+We replace isolation with momentum and hesitation with experimentation. 
+It’s less about perfection and more about consistent, shared progress.
+</p>
+</div>
+
+<div class="card top-right">
+<h3>Recent Sessions</h3>
+<p>Every week members gather to work on personal projects, open-source tools, and shared experiments in focused co-working rooms.</p>
+<img src="https://picsum.photos/300/200">
+</div>
+
+<div class="card left">
+<h3>Mentors</h3>
+<p>
+Members range from beginners writing first functions to experienced engineers mentoring others. 
+Questions are encouraged, experimenting is normal, and progress matters more than perfection.
+</p>
+
+<p>Mentors around the room:</p>
+
+<ul class="mentor-list">
+  <li><strong>Aarav</strong> – Front-end + CSS fixes.</li>
+  <li><strong>Mei</strong> – Python + debugging help.</li>
+  <li><strong>Jordan</strong> – JavaScript + UI ideas.</li>
+  <li><strong>Samira</strong> – Data + charts.</li>
+</ul>
+
+<p>
+Mentors pair-code, unblock you, and help you keep moving.
+</p>
+</div>
+
+<div class="card right">
+<canvas id="pieChart"></canvas>
+<p>Most members report higher consistency and faster progress when coding together.</p>
+</div>
+
+<div class="card bottom-left">
+<h3>Join</h3>
+<p>
+Whether you're debugging your first script or scaling a product, you’ll find others building in parallel. 
+The only rule is to keep building. Show up, write something small, and leave a little further than you started.
+</p>
+</div>
+
+<div class="card bottom-right">
+<h3 class="serif">Impact</h3>
+<p>Thousands of hours have been coded collaboratively. Small sessions compound into real skill growth.</p>
+<img src="https://picsum.photos/300/200">
+</div>
+
+</section>
+
+<!-- EVENTS -->
+<section class="timeline-section">
+<h2 class="serif">Events & Services</h2>
+<div class="timeline">
+<div class="left">Mentor drop-ins</div>
+<div class="right">Project showcases</div>
+<div class="left">Weekly global co-working sessions</div>
+<div class="right">Quiet focus rooms</div>
+<div class="left">Open collaboration rooms</div>
+<div class="right">Pair debugging</div>
+<div class="left">Project shipping sessions</div>
+<div class="right">Community leaderboard</div>
+</div>
+</section>
+
+<!-- ABOUT (moved here + 2 columns) -->
+<section class="brace-wrap">
+<div class="about-grid">
+<div class="card">
+<h2>About Us</h2>
+<p>
+Our sessions are designed for momentum: open your laptop, join a room, and build alongside others. 
+Coding becomes easier when you’re not doing it alone and motivation grows when progress is visible. 
+Small steps compound quickly when taken together.
+</p>
+
+<p>
+This space exists to remove friction between ideas and execution. 
+We celebrate progress, not perfection, and encourage documenting wins along the way. 
+Every session should end with something tangible shipped or improved.
+</p>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/500/300">
+<p>Coding together transforms isolated effort into shared momentum. Show up, code, and leave with progress.</p>
+</div>
+</div>
+</section>
+
+<!-- MISSION -->
+<section class="mission">
+<h2 class="serif">Vision & Mission</h2>
+<div class="mission-line">
+<div class="node">Collaboration</div>
+<div class="node">Momentum</div>
+<div class="node">Consistency</div>
+<div class="node">Experimentation</div>
+<div class="node">Growth</div>
+</div>
+</section>
+
+<!-- ================= COMMUNITY CARD ================= -->
+<div class="card bottom-right">
+  <h3>Let's Build With Each Other!</h3>
+
+  <p>Code_Along thrives on shared energy and mutual accountability. Developers gather weekly across time zones to build in parallel.</p>
+  <p>Members range from beginners writing their first functions to experienced engineers mentoring others. We value curiosity over credentials.</p>
+  <p>We celebrate progress, not perfection. Each session becomes visible momentum that compounds over time.</p>
+  <p>Data shows higher consistency and faster project completion when coding together.</p>
+
+  <h3 style="margin-top:30px;">Impact</h3>
+
+  <div style="margin-top:20px;">
+    <div style="margin-bottom:12px;">
+      <div>Consistency</div>
+      <div style="background:#1a2235;border-radius:8px;overflow:hidden;">
+        <div style="height:16px;width:78%;background:linear-gradient(90deg,#5efcff,#ff6ec7);"></div>
+      </div>
+    </div>
+
+    <div style="margin-bottom:12px;">
+      <div>Projects Shipped</div>
+      <div style="background:#1a2235;border-radius:8px;overflow:hidden;">
+        <div style="height:16px;width:65%;background:linear-gradient(90deg,#c084fc,#7cffcb);"></div>
+      </div>
+    </div>
+
+    <div style="margin-bottom:12px;">
+      <div>Burnout Reduced</div>
+      <div style="background:#1a2235;border-radius:8px;overflow:hidden;">
+        <div style="height:16px;width:72%;background:linear-gradient(90deg,#ffe66d,#ff6ec7);"></div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="feedback-grid">
+
+  <!-- LEFT COLUMN -->
+  <div>
+    <h2>Join Code_Along</h2>
+    <p>Show up. Build. Leave with progress.</p>
+
+    <form>
+      <label>Full Name</label>
+      <input type="text">
+
+      <label>Email</label>
+      <input type="email">
+
+      <label>Skill Level</label>
+      <select>
+        <option>Beginner</option>
+        <option>Intermediate</option>
+        <option>Advanced</option>
+      </select>
+
+      <label>Primary Interest</label>
+      <select>
+        <option>Web Dev</option>
+        <option>Data</option>
+        <option>Automation</option>
+        <option>Creative Coding</option>
+      </select>
+
+      <label>Goals</label>
+      <textarea rows="4"></textarea>
+
+      <label>Weekly Commitment</label>
+      <select>
+        <option>1 session</option>
+        <option>2-3 sessions</option>
+        <option>4+</option>
+      </select>
+
+      <button>Start Building →</button>
+    </form>
+  </div>
+
+  <!-- RIGHT COLUMN -->
+  <div class="feedback-stack">
+
+    <div class="card">
+      <h2 class="serif">Community</h2>
+      <p>The environment is calm, focused, and welcoming. Developers join to work on web apps, data tools, automation scripts, and creative coding experiments.</p>
+      <p>Helping others debug is one of the fastest ways to learn. The more you show up, the more you build.</p>
+    </div>
+
+    <div class="card">
+      <h2>Send Feedback</h2>
+      <input placeholder="Name">
+      <textarea placeholder="What are you building?"></textarea>
+      <button>Submit</button>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+<div class="footer-grid">
+<div>
+<h3>Explore</h3>
+<p>Community</p>
+<p>Projects</p>
+<p>Sessions</p>
+</div>
+
+<div>
+<h3>Contact</h3>
+<p>hello@codealong.dev</p>
+<p>Global community</p>
+</div>
+
+<div>
+<h3>Join</h3>
+<input placeholder="Email">
+<button>Sign Up</button>
+</div>
+</div>
+</footer>
+<div class="cursor"></div>
+<script src="./script.js"></script>
+</body>
+</html>

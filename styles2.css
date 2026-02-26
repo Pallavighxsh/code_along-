@@ -1,0 +1,250 @@
+/* ======================================================
+   SECONDARY PAGE STYLES
+   About / Events / Contact
+   Depends on styles.css being loaded first
+====================================================== */
+
+/* ================= PAGE WRAPPER ================= */
+.page{
+  max-width:1200px;
+  margin:0 auto;
+  padding:60px 60px 80px;
+}
+
+/* nicer inner-page header */
+.page-header{
+  text-align:center;
+  margin-bottom:60px;
+}
+
+.page-header h1{
+  font-size:56px;
+  color:var(--mint);
+  letter-spacing:2px;
+  margin:0;
+  text-shadow:0 0 10px rgba(124,255,203,.25);
+}
+
+.page-header p{
+  margin-top:14px;
+  opacity:.75;
+  font-size:18px;
+}
+
+/* ================= SECTION SPACING ================= */
+.section{
+  margin-bottom:80px;
+}
+
+/* ================= TWO COLUMN GENERIC ================= */
+.two-col{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+  align-items:start;
+}
+
+.two-col .card{
+  height:100%;
+}
+
+/* ================= ABOUT PAGE ================= */
+.about-hero{
+  display:grid;
+  grid-template-columns:1.2fr .8fr;
+  gap:50px;
+  align-items:center;
+}
+
+.about-hero img{
+  width:100%;
+  border-radius:20px;
+}
+
+/* value blocks */
+.value-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+}
+
+.value{
+  background:var(--card-2);
+  padding:30px;
+  border-radius:18px;
+  border:1px solid rgba(255,255,255,.06);
+  transition:.25s;
+}
+
+.value:hover{
+  transform:translateY(-4px);
+  box-shadow:var(--glow-soft);
+}
+
+/* ================= EVENTS PAGE ================= */
+.events-list{
+  display:grid;
+  gap:30px;
+}
+
+.event-card{
+  display:grid;
+  grid-template-columns:200px 1fr auto;
+  gap:30px;
+  align-items:center;
+  background:var(--card);
+  padding:28px;
+  border-radius:20px;
+  border:1px solid rgba(255,255,255,.08);
+  transition:.25s;
+}
+
+.event-card:hover{
+  border-color:var(--blue);
+  box-shadow:var(--glow-soft);
+}
+
+.event-date{
+  font-size:28px;
+  color:var(--yellow);
+  font-weight:700;
+}
+
+.event-title{
+  font-size:22px;
+  margin-bottom:6px;
+}
+
+.event-meta{
+  opacity:.7;
+  font-size:14px;
+}
+
+.event-card button{
+  white-space:nowrap;
+}
+
+/* ================= CONTACT PAGE ================= */
+.contact-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:50px;
+}
+
+.contact-info{
+  display:flex;
+  flex-direction:column;
+  gap:30px;
+}
+
+.info-block{
+  background:var(--card);
+  padding:26px;
+  border-radius:18px;
+  border:1px solid rgba(255,255,255,.06);
+}
+
+/* ================= FORM TWEAKS ================= */
+form{
+  background:var(--card);
+  padding:30px;
+  border-radius:20px;
+  border:1px solid rgba(255,255,255,.06);
+}
+
+form button{
+  width:100%;
+  font-size:16px;
+}
+
+/* ================= SMALL HERO BANNER ================= */
+.banner{
+  background:linear-gradient(90deg, rgba(94,252,255,.12), rgba(255,110,199,.12));
+  border:1px solid rgba(255,255,255,.08);
+  padding:40px;
+  border-radius:24px;
+  text-align:center;
+  margin-bottom:70px;
+}
+
+.banner h2{
+  margin:0;
+  font-size:36px;
+}
+
+.banner p{
+  opacity:.75;
+  margin-top:10px;
+}
+
+/* ================= NAV LINK FIX ================= */
+.menu-grid a{
+  text-decoration:none;
+  color:inherit;
+}
+
+.menu-grid a:hover{
+  color:var(--pink);
+}
+
+/* ================= FOOTER ADJUST ================= */
+.footer{
+  margin-top:100px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width:1000px){
+
+  .page{
+    padding:50px 30px;
+  }
+
+  .two-col{
+    grid-template-columns:1fr;
+  }
+
+  .about-hero{
+    grid-template-columns:1fr;
+  }
+
+  .contact-grid{
+    grid-template-columns:1fr;
+  }
+
+  .event-card{
+    grid-template-columns:1fr;
+    gap:12px;
+  }
+
+  .event-date{
+    font-size:22px;
+  }
+
+  .value-grid{
+    grid-template-columns:1fr;
+  }
+
+  .page-header h1{
+    font-size:40px;
+  }
+}
+
+@media (max-width:600px){
+
+  .page{
+    padding:40px 20px;
+  }
+
+  .banner{
+    padding:26px;
+  }
+
+  .banner h2{
+    font-size:26px;
+  }
+
+  form{
+    padding:22px;
+  }
+}
